@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Naresh Kushwaha
 
-🎯 **Backend Developer | Java | Spring Boot | Microservices | Cloud**
+🎯 **Backend Developer | Java | Spring Boot | Microservices**
 
 💻 Passionate about building scalable, secure, and high-performance systems.  
 Experienced in **JWT Authentication**, **Kafka**, **Redis Caching**, and **Microservices Architecture**.
